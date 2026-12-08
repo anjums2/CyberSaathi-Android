@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "823229296735",
+    "project_id": "cyber-aware-shield",
+    "storage_bucket": "cyber-aware-shield.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823229296735:android:3ad2eca53ac652b0286bea",
+        "android_client_info": {
+          "package_name": "com.cybersaathi.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "823229296735-pf0bdg3ccro5rdtu9df6v6cu1b84kp97.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cybersaathi.app",
+            "certificate_hash": "9005dd11e8a8b83e0320b14163221009c7a7d35a"
+          }
+        },
+        {
+          "client_id": "823229296735-olhlc9jecrnbbgbko0jqoqcrtqmi4ivg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBzURxmwVpxhsBPv23kwgjtpf7d2Y1pCI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "823229296735-olhlc9jecrnbbgbko0jqoqcrtqmi4ivg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
